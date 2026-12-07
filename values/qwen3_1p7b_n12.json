@@ -1,0 +1,2846 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "key": "qwen3_1p7b",
+ "n": 12,
+ "dtype": "float16",
+ "batch": 64,
+ "torch": "2.11.0+cu128",
+ "device": "NVIDIA GeForce RTX 4090",
+ "fixed_date": "2026-12-01",
+ "thinking_kw": {
+  "enable_thinking": false
+ },
+ "answer_ids": {
+  "sst2": [
+   [
+    6785,
+    30487,
+    35490,
+    43903
+   ],
+   [
+    8225,
+    38489,
+    42224,
+    50857
+   ]
+  ],
+  "cola": [
+   [
+    7414,
+    9454,
+    9693,
+    9834
+   ],
+   [
+    902,
+    2152,
+    2308,
+    2753
+   ]
+  ],
+  "trec": [
+   [
+    25973,
+    71478,
+    76857,
+    80219
+   ],
+   [
+    2996,
+    3030,
+    5387,
+    10390
+   ],
+   [
+    4008,
+    4684,
+    5009,
+    7662
+   ],
+   [
+    1697,
+    7357,
+    8987,
+    10680
+   ],
+   [
+    2527,
+    3728,
+    4707,
+    9866
+   ],
+   [
+    1372,
+    2833,
+    4082,
+    5624
+   ]
+  ],
+  "snli": [
+   [
+    7414,
+    9454,
+    9693,
+    9834
+   ],
+   [
+    7196,
+    10696,
+    21390,
+    36760
+   ],
+   [
+    902,
+    2152,
+    2308,
+    2753
+   ]
+  ]
+ },
+ "answer_tokens": {
+  "sst2": [
+   [
+    "Ġpositive",
+    "positive",
+    "Positive",
+    "ĠPositive"
+   ],
+   [
+    "Ġnegative",
+    "Negative",
+    "negative",
+    "ĠNegative"
+   ]
+  ],
+  "cola": [
+   [
+    "ĠYes",
+    "Yes",
+    "yes",
+    "Ġyes"
+   ],
+   [
+    "Ġno",
+    "no",
+    "ĠNo",
+    "No"
+   ]
+  ],
+  "trec": [
+   [
+    "ĠAbb",
+    "Ġabbreviation",
+    "abbreviation",
+    "Abb"
+   ],
+   [
+    "entity",
+    "Entity",
+    "Ġentity",
+    "ĠEntity"
+   ],
+   [
+    "Ġdescription",
+    "description",
+    "Description",
+    "ĠDescription"
+   ],
+   [
+    "Ġperson",
+    "ĠPerson",
+    "person",
+    "Person"
+   ],
+   [
+    "location",
+    "Ġlocation",
+    "Location",
+    "ĠLocation"
+   ],
+   [
+    "Ġnumber",
+    "Number",
+    "number",
+    "ĠNumber"
+   ]
+  ],
+  "snli": [
+   [
+    "ĠYes",
+    "Yes",
+    "yes",
+    "Ġyes"
+   ],
+   [
+    "Ġmaybe",
+    "ĠMaybe",
+    "Maybe",
+    "maybe"
+   ],
+   [
+    "Ġno",
+    "no",
+    "ĠNo",
+    "No"
+   ]
+  ]
+ },
+ "example_prompt": "<|im_start|>user\nIs the sentiment of the following movie review positive or negative? Answer with a single word.\n\nReview: this one is definitely one to skip, even for horror movie fanatics.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+ "instances": [
+  {
+   "id": "sst2-n12-000",
+   "task": "sst2",
+   "full_text": [
+    "this one is definitely one to skip, even for horror movie fanatics."
+   ],
+   "v_full": -19.13871955871582,
+   "v_empty": -11.89105224609375,
+   "std_v": 9.646658146797169,
+   "noise_rms": 0.04135927716316582,
+   "source": "sst2/validation/69",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-001",
+   "task": "sst2",
+   "full_text": [
+    "the movie fails to live up to the sum of its parts."
+   ],
+   "v_full": -19.826976776123047,
+   "v_empty": -10.244545936584473,
+   "std_v": 5.765342415488983,
+   "noise_rms": 0.03394837028751368,
+   "source": "sst2/validation/76",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-002",
+   "task": "sst2",
+   "full_text": [
+    "a gripping movie, played with performances that are all understated and touching."
+   ],
+   "v_full": 14.046076774597168,
+   "v_empty": -11.89105224609375,
+   "std_v": 8.909604502373591,
+   "noise_rms": 0.03631664795831726,
+   "source": "sst2/validation/103",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-003",
+   "task": "sst2",
+   "full_text": [
+    "comes... uncomfortably close to coasting in the treads of the bicycle thief."
+   ],
+   "v_full": -14.921061515808105,
+   "v_empty": -9.318944931030273,
+   "std_v": 2.6534261437203064,
+   "noise_rms": 0.030349705041640297,
+   "source": "sst2/validation/119",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-004",
+   "task": "sst2",
+   "full_text": [
+    "scooby dooby doo / and shaggy too / you both look and sound great."
+   ],
+   "v_full": 7.436509609222412,
+   "v_empty": -8.594683647155762,
+   "std_v": 8.65577962017039,
+   "noise_rms": 0.04594716491003283,
+   "source": "sst2/validation/132",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-005",
+   "task": "sst2",
+   "full_text": [
+    "looks and feels like a project better suited for the small screen."
+   ],
+   "v_full": -16.352615356445312,
+   "v_empty": -10.244545936584473,
+   "std_v": 7.290848682228772,
+   "noise_rms": 0.0388496175336491,
+   "source": "sst2/validation/136",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-006",
+   "task": "sst2",
+   "full_text": [
+    "leigh's film is full of memorable performances from top to bottom."
+   ],
+   "v_full": 17.007915496826172,
+   "v_empty": -10.24290943145752,
+   "std_v": 9.968895012098798,
+   "noise_rms": 0.04023045882925573,
+   "source": "sst2/validation/169",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-007",
+   "task": "sst2",
+   "full_text": [
+    "unfortunately, it's not silly fun unless you enjoy really bad movies."
+   ],
+   "v_full": -18.464813232421875,
+   "v_empty": -11.89105224609375,
+   "std_v": 5.129762345632179,
+   "noise_rms": 0.03342944567031101,
+   "source": "sst2/validation/180",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-008",
+   "task": "sst2",
+   "full_text": [
+    "a by-the-numbers effort that won't do much to enhance the franchise."
+   ],
+   "v_full": -20.41946792602539,
+   "v_empty": -10.24290943145752,
+   "std_v": 4.626030965985937,
+   "noise_rms": 0.032375550364148,
+   "source": "sst2/validation/237",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-009",
+   "task": "sst2",
+   "full_text": [
+    "huston nails both the glad-handing and the choking sense of hollow despair."
+   ],
+   "v_full": 7.260715007781982,
+   "v_empty": -10.24290943145752,
+   "std_v": 6.916400450732017,
+   "noise_rms": 0.04840860212242261,
+   "source": "sst2/validation/249",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-010",
+   "task": "sst2",
+   "full_text": [
+    "\"the time machine\" is a movie that has no interest in itself."
+   ],
+   "v_full": -20.238876342773438,
+   "v_empty": -9.973998069763184,
+   "std_v": 7.255596189646202,
+   "noise_rms": 0.038178411884413205,
+   "source": "sst2/validation/258",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-011",
+   "task": "sst2",
+   "full_text": [
+    "basically a static series of semi-improvised (and semi-coherent) raps between the stars."
+   ],
+   "v_full": -19.3896427154541,
+   "v_empty": -8.199926376342773,
+   "std_v": 2.903263961075551,
+   "noise_rms": 0.028260539743229295,
+   "source": "sst2/validation/278",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-012",
+   "task": "sst2",
+   "full_text": [
+    "... with \"the bourne identity\" we return to the more traditional action genre."
+   ],
+   "v_full": -2.34377121925354,
+   "v_empty": -9.878411293029785,
+   "std_v": 3.8244967092605577,
+   "noise_rms": 0.052881941663317215,
+   "source": "sst2/validation/279",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-013",
+   "task": "sst2",
+   "full_text": [
+    "travels a fascinating arc from hope and euphoria to reality and disillusionment."
+   ],
+   "v_full": -16.14508628845215,
+   "v_empty": -10.24290943145752,
+   "std_v": 8.844012577049364,
+   "noise_rms": 0.04390013147424736,
+   "source": "sst2/validation/297",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-014",
+   "task": "sst2",
+   "full_text": [
+    "the best film about baseball to hit theaters since field of dreams."
+   ],
+   "v_full": 13.94200325012207,
+   "v_empty": -10.244545936584473,
+   "std_v": 8.760426595513291,
+   "noise_rms": 0.04097450395541437,
+   "source": "sst2/validation/313",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-015",
+   "task": "sst2",
+   "full_text": [
+    "and that leaves a hole in the center of the salton sea."
+   ],
+   "v_full": -14.343341827392578,
+   "v_empty": -10.244545936584473,
+   "std_v": 1.7096834138121995,
+   "noise_rms": 0.0278052509648224,
+   "source": "sst2/validation/330",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-016",
+   "task": "sst2",
+   "full_text": [
+    "we haven't seen such hilarity since say it isn't so!"
+   ],
+   "v_full": 5.697389602661133,
+   "v_empty": -8.520429611206055,
+   "std_v": 5.831457878382419,
+   "noise_rms": 0.035385194717662306,
+   "source": "sst2/validation/375",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-017",
+   "task": "sst2",
+   "full_text": [
+    "director andrew niccol... demonstrates a wry understanding of the quirks of fame."
+   ],
+   "v_full": 11.374319076538086,
+   "v_empty": -9.318944931030273,
+   "std_v": 7.422961503321014,
+   "noise_rms": 0.038020339930770045,
+   "source": "sst2/validation/387",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-018",
+   "task": "sst2",
+   "full_text": [
+    "thekids will probably stay amused at the kaleidoscope of big, colorful characters."
+   ],
+   "v_full": 9.57669448852539,
+   "v_empty": -11.89105224609375,
+   "std_v": 8.132738485057851,
+   "noise_rms": 0.04027361014146355,
+   "source": "sst2/validation/389",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-019",
+   "task": "sst2",
+   "full_text": [
+    "mattei is tiresomely grave and long-winded, as if circularity itself indicated profundity."
+   ],
+   "v_full": -18.90488052368164,
+   "v_empty": -11.888317108154297,
+   "std_v": 4.390890542999833,
+   "noise_rms": 0.0343913573139431,
+   "source": "sst2/validation/390",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-020",
+   "task": "sst2",
+   "full_text": [
+    "it's about following your dreams, no matter what your parents think."
+   ],
+   "v_full": 15.22645092010498,
+   "v_empty": -11.89105224609375,
+   "std_v": 5.924600583110526,
+   "noise_rms": 0.03445720410174046,
+   "source": "sst2/validation/496",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-021",
+   "task": "sst2",
+   "full_text": [
+    "a romantic comedy enriched by a sharp eye for manners and mores."
+   ],
+   "v_full": 14.53581428527832,
+   "v_empty": -10.244545936584473,
+   "std_v": 7.71926236182286,
+   "noise_rms": 0.04115931897738885,
+   "source": "sst2/validation/523",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-022",
+   "task": "sst2",
+   "full_text": [
+    "it haunts, horrifies, startles and fascinates; it is impossible to look away."
+   ],
+   "v_full": 9.24913501739502,
+   "v_empty": -12.224365234375,
+   "std_v": 7.205410521073926,
+   "noise_rms": 0.04311420080550766,
+   "source": "sst2/validation/528",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-023",
+   "task": "sst2",
+   "full_text": [
+    "... nothing scary here except for some awful acting and lame special effects."
+   ],
+   "v_full": -22.55215072631836,
+   "v_empty": -9.332786560058594,
+   "std_v": 6.011035288753612,
+   "noise_rms": 0.033303273759267685,
+   "source": "sst2/validation/550",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-024",
+   "task": "sst2",
+   "full_text": [
+    "scorsese doesn't give us a character worth giving a damn about."
+   ],
+   "v_full": -19.2446346282959,
+   "v_empty": -10.24290943145752,
+   "std_v": 6.909644407114692,
+   "noise_rms": 0.039056509628358514,
+   "source": "sst2/validation/562",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-025",
+   "task": "sst2",
+   "full_text": [
+    "the film's tone and pacing are off almost from the get-go."
+   ],
+   "v_full": -20.105419158935547,
+   "v_empty": -10.24290943145752,
+   "std_v": 3.2509421120685333,
+   "noise_rms": 0.02978376738286702,
+   "source": "sst2/validation/572",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-026",
+   "task": "sst2",
+   "full_text": [
+    "puts a human face on a land most westerners are unfamiliar with."
+   ],
+   "v_full": 11.545073509216309,
+   "v_empty": -10.244545936584473,
+   "std_v": 4.946137507983985,
+   "noise_rms": 0.03549929530497425,
+   "source": "sst2/validation/605",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-027",
+   "task": "sst2",
+   "full_text": [
+    "birthday girl is an amusing joy ride, with some surprisingly violent moments."
+   ],
+   "v_full": 9.216398239135742,
+   "v_empty": -11.89105224609375,
+   "std_v": 8.380455349131083,
+   "noise_rms": 0.03801627749993033,
+   "source": "sst2/validation/655",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-028",
+   "task": "sst2",
+   "full_text": [
+    "more romantic, more emotional and ultimately more satisfying than the teary-eyed original."
+   ],
+   "v_full": 16.400209426879883,
+   "v_empty": -11.89105224609375,
+   "std_v": 7.990984471490465,
+   "noise_rms": 0.03811848442980164,
+   "source": "sst2/validation/686",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-029",
+   "task": "sst2",
+   "full_text": [
+    "whaley's determination to immerse you in sheer, unrelenting wretchedness is exhausting."
+   ],
+   "v_full": -19.167484283447266,
+   "v_empty": -11.888317108154297,
+   "std_v": 6.854455827242956,
+   "noise_rms": 0.03702298660982921,
+   "source": "sst2/validation/719",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-030",
+   "task": "sst2",
+   "full_text": [
+    "american chai encourages rueful laughter at stereotypes only an indian-american would recognize."
+   ],
+   "v_full": -9.625127792358398,
+   "v_empty": -10.24290943145752,
+   "std_v": 3.8532407548037177,
+   "noise_rms": 0.033828506815554785,
+   "source": "sst2/validation/736",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-031",
+   "task": "sst2",
+   "full_text": [
+    "it's a lovely film with lovely performances by buy and accorsi."
+   ],
+   "v_full": 13.434465408325195,
+   "v_empty": -10.24290943145752,
+   "std_v": 9.147686677364584,
+   "noise_rms": 0.03960240256340918,
+   "source": "sst2/validation/762",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-032",
+   "task": "sst2",
+   "full_text": [
+    "prurient playthings aside, there's little to love about this english trifle."
+   ],
+   "v_full": -19.262500762939453,
+   "v_empty": -11.888317108154297,
+   "std_v": 6.502193173091507,
+   "noise_rms": 0.03327279965030674,
+   "source": "sst2/validation/779",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-033",
+   "task": "sst2",
+   "full_text": [
+    "a tender, witty, captivating film about friendship, love, memory, trust and loyalty."
+   ],
+   "v_full": 17.10468864440918,
+   "v_empty": -12.294771194458008,
+   "std_v": 5.644940314091609,
+   "noise_rms": 0.03145089954376418,
+   "source": "sst2/validation/799",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-034",
+   "task": "sst2",
+   "full_text": [
+    "it wants to tweak them with a taste of tangy new humor."
+   ],
+   "v_full": -3.761547327041626,
+   "v_empty": -10.244545936584473,
+   "std_v": 5.5400145508918985,
+   "noise_rms": 0.03747807081818742,
+   "source": "sst2/validation/823",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-035",
+   "task": "sst2",
+   "full_text": [
+    "a better title, for all concerned, might be swept under the rug."
+   ],
+   "v_full": -13.09240436553955,
+   "v_empty": -11.555477142333984,
+   "std_v": 2.739347040150414,
+   "noise_rms": 0.031583246859913545,
+   "source": "sst2/validation/842",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-036",
+   "task": "sst2",
+   "full_text": [
+    "it's also heavy-handed and devotes too much time to bigoted views."
+   ],
+   "v_full": -21.966821670532227,
+   "v_empty": -10.24290943145752,
+   "std_v": 3.4015495113955074,
+   "noise_rms": 0.029184666865086653,
+   "source": "sst2/test/10",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-037",
+   "task": "sst2",
+   "full_text": [
+    "characters wander into predictably treacherous situations even though they should know better."
+   ],
+   "v_full": -18.338054656982422,
+   "v_empty": -10.24290943145752,
+   "std_v": 3.1681913573806644,
+   "noise_rms": 0.02924564336864971,
+   "source": "sst2/test/88",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-038",
+   "task": "sst2",
+   "full_text": [
+    "he has not learned that storytelling is what the movies are about."
+   ],
+   "v_full": -18.824562072753906,
+   "v_empty": -10.244545936584473,
+   "std_v": 4.9099481169824815,
+   "noise_rms": 0.032308872546032714,
+   "source": "sst2/test/112",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-039",
+   "task": "sst2",
+   "full_text": [
+    "has little on its mind aside from scoring points with drag gags."
+   ],
+   "v_full": -15.202260971069336,
+   "v_empty": -10.244545936584473,
+   "std_v": 3.4479048863287303,
+   "noise_rms": 0.03347002124121026,
+   "source": "sst2/test/173",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-040",
+   "task": "sst2",
+   "full_text": [
+    "watching scarlet diva, one is poised for titillation, raw insight or both."
+   ],
+   "v_full": 5.996770858764648,
+   "v_empty": -11.555477142333984,
+   "std_v": 6.797216484221545,
+   "noise_rms": 0.045270910006780206,
+   "source": "sst2/test/190",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-041",
+   "task": "sst2",
+   "full_text": [
+    "if melville is creatively a great whale, this film is canned tuna."
+   ],
+   "v_full": -18.279573440551758,
+   "v_empty": -11.89105224609375,
+   "std_v": 8.00653492164522,
+   "noise_rms": 0.03474821434432956,
+   "source": "sst2/test/194",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-042",
+   "task": "sst2",
+   "full_text": [
+    "some movies are like a tasty hors-d'oeuvre; this one is a feast."
+   ],
+   "v_full": 13.198351860046387,
+   "v_empty": -11.474435806274414,
+   "std_v": 8.916808063937973,
+   "noise_rms": 0.03677961768296224,
+   "source": "sst2/test/225",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-043",
+   "task": "sst2",
+   "full_text": [
+    "an ultra-low-budget indie debut that smacks more of good intentions than talent."
+   ],
+   "v_full": -18.763126373291016,
+   "v_empty": -10.24290943145752,
+   "std_v": 8.354130648224402,
+   "noise_rms": 0.04690511574077967,
+   "source": "sst2/test/262",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-044",
+   "task": "sst2",
+   "full_text": [
+    "enough trivializes an important crisis, reduces it to an almost comic embarrassment."
+   ],
+   "v_full": -19.232236862182617,
+   "v_empty": -11.89105224609375,
+   "std_v": 4.977960939489767,
+   "noise_rms": 0.030663764927187753,
+   "source": "sst2/test/296",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-045",
+   "task": "sst2",
+   "full_text": [
+    "a film that is a portrait of grace in an imperfect world."
+   ],
+   "v_full": 11.946239471435547,
+   "v_empty": -10.244545936584473,
+   "std_v": 7.499337007469344,
+   "noise_rms": 0.04050468242894369,
+   "source": "sst2/test/318",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-046",
+   "task": "sst2",
+   "full_text": [
+    "merely as a technical, logistical feat, russian ark marks a cinematic milestone."
+   ],
+   "v_full": 5.453080654144287,
+   "v_empty": -11.573293685913086,
+   "std_v": 8.729342323470725,
+   "noise_rms": 0.0404689190513119,
+   "source": "sst2/test/327",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-047",
+   "task": "sst2",
+   "full_text": [
+    "the long-range appeal of \"minority report\" should transcend any awards it bags."
+   ],
+   "v_full": 6.62459659576416,
+   "v_empty": -9.973998069763184,
+   "std_v": 6.531891980960773,
+   "noise_rms": 0.042789157585538605,
+   "source": "sst2/test/335",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-048",
+   "task": "sst2",
+   "full_text": [
+    "i enjoyed the ride (bumps and all), creamy depth, and ultimate theme."
+   ],
+   "v_full": 16.459854125976562,
+   "v_empty": -11.109209060668945,
+   "std_v": 9.468317855427218,
+   "noise_rms": 0.03503194954916919,
+   "source": "sst2/test/431",
+   "tokenization_note": null
+  },
+  {
+   "id": "sst2-n12-049",
+   "task": "sst2",
+   "full_text": [
+    "so clichéd that, at one point, they literally upset an apple cart."
+   ],
+   "v_full": -18.9163761138916,
+   "v_empty": -11.555477142333984,
+   "std_v": 2.5982803565850014,
+   "noise_rms": 0.027909744736237502,
+   "source": "sst2/test/436",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-000",
+   "task": "cola",
+   "full_text": [
+    "The more people you give beer to, the more people get sick."
+   ],
+   "v_full": 13.359519958496094,
+   "v_empty": -4.790232181549072,
+   "std_v": 3.032801800783287,
+   "noise_rms": 0.043372009694298684,
+   "source": "cola/validation/12",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-001",
+   "task": "cola",
+   "full_text": [
+    "Here's a knife with which for you to cut up the onions."
+   ],
+   "v_full": -0.3746863603591919,
+   "v_empty": -0.7193475365638733,
+   "std_v": 5.775303657092548,
+   "noise_rms": 0.050680468844228464,
+   "source": "cola/validation/105",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-002",
+   "task": "cola",
+   "full_text": [
+    "Poor Bill, it had started to rain and he had no umbrella."
+   ],
+   "v_full": 9.250516891479492,
+   "v_empty": -4.790232181549072,
+   "std_v": 4.318627788219862,
+   "noise_rms": 0.04102417869101107,
+   "source": "cola/validation/115",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-003",
+   "task": "cola",
+   "full_text": [
+    "I know that Meg's attracted to Harry, but they don't know who."
+   ],
+   "v_full": 10.000493049621582,
+   "v_empty": -4.790232181549072,
+   "std_v": 3.841572392264037,
+   "noise_rms": 0.04233150241896927,
+   "source": "cola/validation/545",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-004",
+   "task": "cola",
+   "full_text": [
+    "The committee knows whose efforts to achieve peace the world should honor."
+   ],
+   "v_full": -12.766115188598633,
+   "v_empty": -0.7193475365638733,
+   "std_v": 2.6331090049271095,
+   "noise_rms": 0.044516840295866146,
+   "source": "cola/validation/303",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-005",
+   "task": "cola",
+   "full_text": [
+    "She said she had spoken to everybody, but he wasn't sure who."
+   ],
+   "v_full": 16.765840530395508,
+   "v_empty": -4.790232181549072,
+   "std_v": 4.447083413445438,
+   "noise_rms": 0.041469679191134534,
+   "source": "cola/validation/548",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-006",
+   "task": "cola",
+   "full_text": [
+    "That kind of person is hard to find anyone to look after."
+   ],
+   "v_full": -13.110318183898926,
+   "v_empty": -0.7193475365638733,
+   "std_v": 4.308295011986643,
+   "noise_rms": 0.046546798803782256,
+   "source": "cola/validation/320",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-007",
+   "task": "cola",
+   "full_text": [
+    "She doesn't meet anyone for dinner, but they can't figure out who."
+   ],
+   "v_full": 3.0943710803985596,
+   "v_empty": -4.790232181549072,
+   "std_v": 2.584617938177419,
+   "noise_rms": 0.042728308691887665,
+   "source": "cola/validation/551",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-008",
+   "task": "cola",
+   "full_text": [
+    "It isn't because Sue said anything bad about me that I'm angry."
+   ],
+   "v_full": -1.4061129093170166,
+   "v_empty": -0.7503056526184082,
+   "std_v": 5.001188041265237,
+   "noise_rms": 0.048421153213973174,
+   "source": "cola/validation/327",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-009",
+   "task": "cola",
+   "full_text": [
+    "He announced he had eaten the asparagus, but we didn't know what."
+   ],
+   "v_full": 8.90657901763916,
+   "v_empty": -4.790232181549072,
+   "std_v": 3.9648535434576346,
+   "noise_rms": 0.04159250947863217,
+   "source": "cola/validation/569",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-010",
+   "task": "cola",
+   "full_text": [
+    "There were four men arriving at the station when I pulled up."
+   ],
+   "v_full": 15.89076042175293,
+   "v_empty": -0.7193475365638733,
+   "std_v": 4.676664426103196,
+   "noise_rms": 0.04668403254422325,
+   "source": "cola/validation/376",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-011",
+   "task": "cola",
+   "full_text": [
+    "Maytag will give a brand-new dryer to the winner of the Mrs."
+   ],
+   "v_full": -12.42470645904541,
+   "v_empty": -0.7503056526184082,
+   "std_v": 2.724602371284615,
+   "noise_rms": 0.041964802780331656,
+   "source": "cola/validation/660",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-012",
+   "task": "cola",
+   "full_text": [
+    "The Dodgers beat the Red Sox and were beaten by the Giants."
+   ],
+   "v_full": -10.656633377075195,
+   "v_empty": -0.7193475365638733,
+   "std_v": 6.223549037089903,
+   "noise_rms": 0.04756193385404906,
+   "source": "cola/validation/396",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-013",
+   "task": "cola",
+   "full_text": [
+    "Mary arranged for, in St. Louis, John to rent a house cheap."
+   ],
+   "v_full": -9.98576831817627,
+   "v_empty": -8.581695556640625,
+   "std_v": 2.1328927411719496,
+   "noise_rms": 0.04048569072292579,
+   "source": "cola/validation/704",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-014",
+   "task": "cola",
+   "full_text": [
+    "Tom said he would and Bill actually did eat a raw eggplant."
+   ],
+   "v_full": 17.09418487548828,
+   "v_empty": -0.7193475365638733,
+   "std_v": 8.059271184031275,
+   "noise_rms": 0.04836385527458823,
+   "source": "cola/validation/400",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-015",
+   "task": "cola",
+   "full_text": [
+    "Who for Sandy to talk to is still enrolled in the class?"
+   ],
+   "v_full": -14.1880521774292,
+   "v_empty": 5.546992301940918,
+   "std_v": 3.8789514650633086,
+   "noise_rms": 0.046754649797577194,
+   "source": "cola/validation/733",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-016",
+   "task": "cola",
+   "full_text": [
+    "The wealthy young man bought that piano for his secret fiancée."
+   ],
+   "v_full": 11.017487525939941,
+   "v_empty": -10.723488807678223,
+   "std_v": 5.16488143389815,
+   "noise_rms": 0.04685718495019813,
+   "source": "cola/validation/401",
+   "tokenization_note": "a non-ASCII letter splits a word into two players"
+  },
+  {
+   "id": "cola-n12-017",
+   "task": "cola",
+   "full_text": [
+    "The more John eats, the tighter keep your mouth shut about it."
+   ],
+   "v_full": -19.741920471191406,
+   "v_empty": -4.790232181549072,
+   "std_v": 1.5992886911118764,
+   "noise_rms": 0.04125585456419603,
+   "source": "cola/train/130",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-018",
+   "task": "cola",
+   "full_text": [
+    "Pat was awarded the Golden Fleece Award and very upset about it."
+   ],
+   "v_full": 17.640684127807617,
+   "v_empty": -0.7193475365638733,
+   "std_v": 6.710771319259919,
+   "noise_rms": 0.04489181701217879,
+   "source": "cola/validation/427",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-019",
+   "task": "cola",
+   "full_text": [
+    "I can well imagine the more him eating, the fatter him getting."
+   ],
+   "v_full": -18.45521354675293,
+   "v_empty": -4.790232181549072,
+   "std_v": 1.3450877235013374,
+   "noise_rms": 0.03617456608546147,
+   "source": "cola/train/136",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-020",
+   "task": "cola",
+   "full_text": [
+    "It is not true that I might be going to the party."
+   ],
+   "v_full": 10.500076293945312,
+   "v_empty": -0.7193475365638733,
+   "std_v": 4.529441177872594,
+   "noise_rms": 0.05154470195320338,
+   "source": "cola/validation/479",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-021",
+   "task": "cola",
+   "full_text": [
+    "It is important the more you eat, the more careful to be."
+   ],
+   "v_full": -18.109634399414062,
+   "v_empty": -4.790232181549072,
+   "std_v": 1.416926816725086,
+   "noise_rms": 0.04019359691418502,
+   "source": "cola/train/140",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-022",
+   "task": "cola",
+   "full_text": [
+    "I might be not going to the party but washing my hair"
+   ],
+   "v_full": -16.81437873840332,
+   "v_empty": -2.966831922531128,
+   "std_v": 3.108865555556595,
+   "noise_rms": 0.056798710271084435,
+   "source": "cola/validation/503",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-023",
+   "task": "cola",
+   "full_text": [
+    "The more obnoxious Fred, the less attention you should pay to him."
+   ],
+   "v_full": -8.844008445739746,
+   "v_empty": -4.790232181549072,
+   "std_v": 2.212277519893904,
+   "noise_rms": 0.040916108397251905,
+   "source": "cola/train/171",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-024",
+   "task": "cola",
+   "full_text": [
+    "I know that Meg's attracted to Harry, but they don't know who."
+   ],
+   "v_full": 10.000493049621582,
+   "v_empty": -4.790232181549072,
+   "std_v": 3.841572392264037,
+   "noise_rms": 0.046735955061992934,
+   "source": "cola/validation/547",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-025",
+   "task": "cola",
+   "full_text": [
+    "The more obnoxious Fred, the less you should pay attention to him."
+   ],
+   "v_full": -10.469191551208496,
+   "v_empty": -4.790232181549072,
+   "std_v": 2.4529540152410627,
+   "noise_rms": 0.04420100016668352,
+   "source": "cola/train/173",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-026",
+   "task": "cola",
+   "full_text": [
+    "She talked to John or Mary but I don't know which one."
+   ],
+   "v_full": -0.40606242418289185,
+   "v_empty": -0.7193475365638733,
+   "std_v": 3.958500549779837,
+   "noise_rms": 0.04564871842564295,
+   "source": "cola/validation/573",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-027",
+   "task": "cola",
+   "full_text": [
+    "The fatter that that he gets bothers him, the more he eats."
+   ],
+   "v_full": -17.297222137451172,
+   "v_empty": -4.790232181549072,
+   "std_v": 1.4001235609602343,
+   "noise_rms": 0.040921335682106624,
+   "source": "cola/train/186",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-028",
+   "task": "cola",
+   "full_text": [
+    "I will see them, but I don't know how many of them."
+   ],
+   "v_full": 14.609550476074219,
+   "v_empty": -4.790232181549072,
+   "std_v": 5.820835789948766,
+   "noise_rms": 0.04467112587796019,
+   "source": "cola/validation/575",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-029",
+   "task": "cola",
+   "full_text": [
+    "The more he eats, the poorer he knows a woman that gets."
+   ],
+   "v_full": -16.375961303710938,
+   "v_empty": -4.790232181549072,
+   "std_v": 2.1028258832066085,
+   "noise_rms": 0.04156186250808247,
+   "source": "cola/train/197",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-030",
+   "task": "cola",
+   "full_text": [
+    "It was believed by the students that they would have an exam."
+   ],
+   "v_full": 14.609587669372559,
+   "v_empty": -0.7193475365638733,
+   "std_v": 3.0352519851352002,
+   "noise_rms": 0.04343405095923394,
+   "source": "cola/validation/629",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-031",
+   "task": "cola",
+   "full_text": [
+    "You give every senator enough opportunity and he will succumb to corruption."
+   ],
+   "v_full": -2.843604326248169,
+   "v_empty": -0.7193475365638733,
+   "std_v": 4.246424434656393,
+   "noise_rms": 0.04465375384542597,
+   "source": "cola/train/270",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-032",
+   "task": "cola",
+   "full_text": [
+    "I no more could have stolen that steak than Jack the diamonds."
+   ],
+   "v_full": -6.500561714172363,
+   "v_empty": -0.7193475365638733,
+   "std_v": 4.673535504591372,
+   "noise_rms": 0.045237656803140035,
+   "source": "cola/validation/646",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-033",
+   "task": "cola",
+   "full_text": [
+    "How do you wonder whether John said that Mary solved the problem?"
+   ],
+   "v_full": -1.4998753070831299,
+   "v_empty": 5.546992301940918,
+   "std_v": 3.902200921019684,
+   "noise_rms": 0.049251909776202765,
+   "source": "cola/train/359",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-034",
+   "task": "cola",
+   "full_text": [
+    "Whenever Russia has made a major political blunder, the U.S. has too."
+   ],
+   "v_full": 14.406465530395508,
+   "v_empty": -4.790232181549072,
+   "std_v": 4.360028816185994,
+   "noise_rms": 0.0428540437248781,
+   "source": "cola/validation/664",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-035",
+   "task": "cola",
+   "full_text": [
+    "The fact that no candidate was elected shows that he was inadequate."
+   ],
+   "v_full": 11.09415054321289,
+   "v_empty": -0.7193475365638733,
+   "std_v": 3.6948369376967567,
+   "noise_rms": 0.04175119256778881,
+   "source": "cola/train/383",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-036",
+   "task": "cola",
+   "full_text": [
+    "Bill's story about Sue may be amazing, but Max's is virtually incredible."
+   ],
+   "v_full": 13.65655517578125,
+   "v_empty": -4.790232181549072,
+   "std_v": 3.569103810244578,
+   "noise_rms": 0.04630448074542915,
+   "source": "cola/validation/668",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-037",
+   "task": "cola",
+   "full_text": [
+    "Bill seems to be obnoxious, but I don't think that Sam happens."
+   ],
+   "v_full": -16.48466682434082,
+   "v_empty": -4.790232181549072,
+   "std_v": 2.807922191487404,
+   "noise_rms": 0.039070067598894885,
+   "source": "cola/train/493",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-038",
+   "task": "cola",
+   "full_text": [
+    "Give me the phone number of the person whose mother's dog died."
+   ],
+   "v_full": 9.406737327575684,
+   "v_empty": -0.7193475365638733,
+   "std_v": 4.287793469570658,
+   "noise_rms": 0.04051622463497838,
+   "source": "cola/validation/691",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-039",
+   "task": "cola",
+   "full_text": [
+    "Bill seems to be obnoxious, but I don't think that Sam tends."
+   ],
+   "v_full": -16.70346450805664,
+   "v_empty": -4.790232181549072,
+   "std_v": 2.373649277363336,
+   "noise_rms": 0.04225236286440454,
+   "source": "cola/train/495",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-040",
+   "task": "cola",
+   "full_text": [
+    "All who lost money in the scam are eligible for the program."
+   ],
+   "v_full": 14.203262329101562,
+   "v_empty": -0.7193475365638733,
+   "std_v": 3.716307529496531,
+   "noise_rms": 0.04089488304870188,
+   "source": "cola/validation/732",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-041",
+   "task": "cola",
+   "full_text": [
+    "It's we go to the meeting, that Sally will tell us when."
+   ],
+   "v_full": -15.468841552734375,
+   "v_empty": -4.790232181549072,
+   "std_v": 2.1955262269808684,
+   "noise_rms": 0.04186586293977111,
+   "source": "cola/train/862",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-042",
+   "task": "cola",
+   "full_text": [
+    "What additional categories and rules would be required to handle these verbs?"
+   ],
+   "v_full": 14.906498908996582,
+   "v_empty": 5.546992301940918,
+   "std_v": 5.800046289302715,
+   "noise_rms": 0.05442859318611453,
+   "source": "cola/validation/821",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-043",
+   "task": "cola",
+   "full_text": [
+    "You shouldn't play with rifles because play with rifles to is dangerous."
+   ],
+   "v_full": -17.06269645690918,
+   "v_empty": -0.7193475365638733,
+   "std_v": 3.1403202625657656,
+   "noise_rms": 0.050890373418134384,
+   "source": "cola/train/885",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-044",
+   "task": "cola",
+   "full_text": [
+    "John told Mary that it was important to Fred to leave early."
+   ],
+   "v_full": -7.720164775848389,
+   "v_empty": -0.7193475365638733,
+   "std_v": 7.229027053985017,
+   "noise_rms": 0.05177113983524124,
+   "source": "cola/validation/998",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-045",
+   "task": "cola",
+   "full_text": [
+    "Sam stood near yesterday every one of the women we'd been discussing."
+   ],
+   "v_full": -14.781618118286133,
+   "v_empty": -0.7193475365638733,
+   "std_v": 2.395905779276705,
+   "noise_rms": 0.04459932550319147,
+   "source": "cola/train/924",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-046",
+   "task": "cola",
+   "full_text": [
+    "It is obvious that the more you eat, the less you want."
+   ],
+   "v_full": 11.672088623046875,
+   "v_empty": -4.790232181549072,
+   "std_v": 1.8536190478701455,
+   "noise_rms": 0.04057176261455066,
+   "source": "cola/train/109",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-047",
+   "task": "cola",
+   "full_text": [
+    "Old pictures of themselves convinced the children to pretend to be adults."
+   ],
+   "v_full": 4.251010417938232,
+   "v_empty": -0.7193475365638733,
+   "std_v": 3.7851550808172263,
+   "noise_rms": 0.045872890816046,
+   "source": "cola/train/1069",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-048",
+   "task": "cola",
+   "full_text": [
+    "You should always lock your door, no matter how fancy the hotel."
+   ],
+   "v_full": 16.031421661376953,
+   "v_empty": -4.790232181549072,
+   "std_v": 3.7119838483209353,
+   "noise_rms": 0.04576210636220353,
+   "source": "cola/train/177",
+   "tokenization_note": null
+  },
+  {
+   "id": "cola-n12-049",
+   "task": "cola",
+   "full_text": [
+    "Each other's houses proved to the women that they had bad taste."
+   ],
+   "v_full": -17.547199249267578,
+   "v_empty": -0.7193475365638733,
+   "std_v": 2.5029967466431575,
+   "noise_rms": 0.039235217023819685,
+   "source": "cola/train/1070",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-000",
+   "task": "trec",
+   "full_text": [
+    "What is the average speed of the horses at the Kentucky Derby ?"
+   ],
+   "v_full": 22.622072219848633,
+   "v_empty": 10.756187438964844,
+   "std_v": 3.5863581822952986,
+   "noise_rms": 0.05871186664787421,
+   "source": "trec/test/30",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-001",
+   "task": "trec",
+   "full_text": [
+    "What is the length of the coastline of the state of Alaska ?"
+   ],
+   "v_full": 25.17697525024414,
+   "v_empty": 10.756187438964844,
+   "std_v": 4.966833850013689,
+   "noise_rms": 0.0621033615858474,
+   "source": "trec/test/112",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-002",
+   "task": "trec",
+   "full_text": [
+    "What is the distance in miles from the earth to the sun ?"
+   ],
+   "v_full": 24.692163467407227,
+   "v_empty": 10.756187438964844,
+   "std_v": 3.744241260788582,
+   "noise_rms": 0.056138570153355605,
+   "source": "trec/test/191",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-003",
+   "task": "trec",
+   "full_text": [
+    "What New York City structure is also known as the Twin Towers ?"
+   ],
+   "v_full": -6.564757823944092,
+   "v_empty": -14.734389305114746,
+   "std_v": 3.563428689932748,
+   "noise_rms": 0.05453185557933812,
+   "source": "trec/test/213",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-004",
+   "task": "trec",
+   "full_text": [
+    "Who was the first African American to play for the Brooklyn Dodgers ?"
+   ],
+   "v_full": 5.031208038330078,
+   "v_empty": -13.906234741210938,
+   "std_v": 5.6545795334200735,
+   "noise_rms": 0.062406470694146066,
+   "source": "trec/test/260",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-005",
+   "task": "trec",
+   "full_text": [
+    "What is the difference between AM radio stations and FM radio stations ?"
+   ],
+   "v_full": -16.46875,
+   "v_empty": -16.76564598083496,
+   "std_v": 1.7806371979230704,
+   "noise_rms": 0.046706739577779675,
+   "source": "trec/test/271",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-006",
+   "task": "trec",
+   "full_text": [
+    "What is the name given to the Tiger at Louisiana State University ?"
+   ],
+   "v_full": -7.407182216644287,
+   "v_empty": -11.500008583068848,
+   "std_v": 3.7647162031770898,
+   "noise_rms": 0.05651613125575102,
+   "source": "trec/test/431",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-007",
+   "task": "trec",
+   "full_text": [
+    "Who is the actress known for her role in the movie `` Gypsy '' ?"
+   ],
+   "v_full": 10.517190933227539,
+   "v_empty": -15.515536308288574,
+   "std_v": 7.6406133407548165,
+   "noise_rms": 0.07092572291806182,
+   "source": "trec/test/444",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-008",
+   "task": "trec",
+   "full_text": [
+    "What was the name of the first U.S. satellite sent into space ?"
+   ],
+   "v_full": -16.29690933227539,
+   "v_empty": -11.500008583068848,
+   "std_v": 2.308004260051096,
+   "noise_rms": 0.05712228683496841,
+   "source": "trec/test/480",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-009",
+   "task": "trec",
+   "full_text": [
+    "What fowl grabs the spotlight after the Chinese Year of the Monkey ?"
+   ],
+   "v_full": -14.468811988830566,
+   "v_empty": -11.500008583068848,
+   "std_v": 2.3598113440561206,
+   "noise_rms": 0.054745348374465826,
+   "source": "trec/train/3",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-010",
+   "task": "trec",
+   "full_text": [
+    "What is considered the costliest disaster the insurance industry has ever faced ?"
+   ],
+   "v_full": -24.140625,
+   "v_empty": -11.500008583068848,
+   "std_v": 4.638238655595774,
+   "noise_rms": 0.056251601011099,
+   "source": "trec/train/14",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-011",
+   "task": "trec",
+   "full_text": [
+    "What did the only repealed amendment to the U.S. Constitution deal with ?"
+   ],
+   "v_full": -22.109426498413086,
+   "v_empty": -16.76564598083496,
+   "std_v": 1.7167818016377179,
+   "noise_rms": 0.04861207575196682,
+   "source": "trec/train/16",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-012",
+   "task": "trec",
+   "full_text": [
+    "What does the six-footed Musca domestica become when it enters a house ?"
+   ],
+   "v_full": -17.625,
+   "v_empty": -11.531258583068848,
+   "std_v": 2.17040641070128,
+   "noise_rms": 0.05252124725333886,
+   "source": "trec/train/72",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-013",
+   "task": "trec",
+   "full_text": [
+    "How is the election of a new Pope announced to the world ?"
+   ],
+   "v_full": -17.064002990722656,
+   "v_empty": -16.76564598083496,
+   "std_v": 1.5620511266740307,
+   "noise_rms": 0.046592320182052,
+   "source": "trec/train/122",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-014",
+   "task": "trec",
+   "full_text": [
+    "What piano company claims its product is the `` Instrument of the immortals '' ?"
+   ],
+   "v_full": -17.796886444091797,
+   "v_empty": -15.515536308288574,
+   "std_v": 2.2970929203794666,
+   "noise_rms": 0.0552526077493443,
+   "source": "trec/train/128",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-015",
+   "task": "trec",
+   "full_text": [
+    "What Hollywood dog died in the arms of Jean Harlow in 1932 ?"
+   ],
+   "v_full": -13.750005722045898,
+   "v_empty": -11.531258583068848,
+   "std_v": 3.0430346315001464,
+   "noise_rms": 0.05844363828552445,
+   "source": "trec/train/133",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-016",
+   "task": "trec",
+   "full_text": [
+    "What album put The Beatles on the cover of Time in 1967 ?"
+   ],
+   "v_full": -16.375001907348633,
+   "v_empty": -11.500008583068848,
+   "std_v": 2.002521681988806,
+   "noise_rms": 0.06283609830528994,
+   "source": "trec/train/157",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-017",
+   "task": "trec",
+   "full_text": [
+    "What sun-blasted , 14-mile wide valley is just north of the Mojave desert ?"
+   ],
+   "v_full": -14.812501907348633,
+   "v_empty": -15.062508583068848,
+   "std_v": 3.43519541049924,
+   "noise_rms": 0.06296162393218331,
+   "source": "trec/train/167",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-018",
+   "task": "trec",
+   "full_text": [
+    "What is the name of the city that Maurizio Pellegrin lives in ?"
+   ],
+   "v_full": -5.531416893005371,
+   "v_empty": -14.78126335144043,
+   "std_v": 3.7890121639799403,
+   "noise_rms": 0.059566982491951914,
+   "source": "trec/train/179",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-019",
+   "task": "trec",
+   "full_text": [
+    "What game 's board shows the territories of Irkutsk , Yakutsk and Kamchatka ?"
+   ],
+   "v_full": -11.532194137573242,
+   "v_empty": -13.015626907348633,
+   "std_v": 2.220904596520766,
+   "noise_rms": 0.06381618396381927,
+   "source": "trec/train/181",
+   "tokenization_note": "clitic 's split into a kept apostrophe and a player s"
+  },
+  {
+   "id": "trec-n12-020",
+   "task": "trec",
+   "full_text": [
+    "When did the royal wedding of Prince Andrew and Fergie take place ?"
+   ],
+   "v_full": 19.42462158203125,
+   "v_empty": 10.756187438964844,
+   "std_v": 2.6490763045704346,
+   "noise_rms": 0.04932166166359813,
+   "source": "trec/train/203",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-021",
+   "task": "trec",
+   "full_text": [
+    "What South American city has the world 's highest commercial landing field ?"
+   ],
+   "v_full": -13.906376838684082,
+   "v_empty": -10.937679290771484,
+   "std_v": 2.8479358926059786,
+   "noise_rms": 0.05729679617519346,
+   "source": "trec/train/212",
+   "tokenization_note": "clitic 's split into a kept apostrophe and a player s"
+  },
+  {
+   "id": "trec-n12-022",
+   "task": "trec",
+   "full_text": [
+    "What is the daily requirement of folic acid for an expectant mother ?"
+   ],
+   "v_full": -25.265625,
+   "v_empty": -16.78127098083496,
+   "std_v": 2.081861349069857,
+   "noise_rms": 0.049423999773571314,
+   "source": "trec/train/223",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-023",
+   "task": "trec",
+   "full_text": [
+    "How many South American countries have the letter Z in their names ?"
+   ],
+   "v_full": 24.817031860351562,
+   "v_empty": 10.756187438964844,
+   "std_v": 4.635020736090185,
+   "noise_rms": 0.05761898594456864,
+   "source": "trec/train/242",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-024",
+   "task": "trec",
+   "full_text": [
+    "What diminutive American female gymnast stole the show at the 1984 Olympics ?"
+   ],
+   "v_full": -14.812504768371582,
+   "v_empty": -14.031233787536621,
+   "std_v": 3.6814145534376257,
+   "noise_rms": 0.07009180313296114,
+   "source": "trec/train/251",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-025",
+   "task": "trec",
+   "full_text": [
+    "How can I find out what year a Beanie Baby was introduced ?"
+   ],
+   "v_full": -21.53125,
+   "v_empty": -16.76564598083496,
+   "std_v": 2.7406750025288162,
+   "noise_rms": 0.043582240438241236,
+   "source": "trec/train/266",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-026",
+   "task": "trec",
+   "full_text": [
+    "What toy company is the world 's No.1 maker of female apparel ?"
+   ],
+   "v_full": -35.81247329711914,
+   "v_empty": -11.781381607055664,
+   "std_v": 7.653137373528169,
+   "noise_rms": 0.08286060972403646,
+   "source": "trec/train/301",
+   "tokenization_note": "clitic 's split into a kept apostrophe and a player s"
+  },
+  {
+   "id": "trec-n12-027",
+   "task": "trec",
+   "full_text": [
+    "What product did Robert Conrad dare people to knock off his shoulder ?"
+   ],
+   "v_full": -15.875000953674316,
+   "v_empty": -11.500008583068848,
+   "std_v": 2.0695460659034244,
+   "noise_rms": 0.05056269171448452,
+   "source": "trec/train/345",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-028",
+   "task": "trec",
+   "full_text": [
+    "What 's the American dollar equivalent for 8 pounds in the U.K. ?"
+   ],
+   "v_full": 19.278039932250977,
+   "v_empty": 8.212825775146484,
+   "std_v": 2.9105646221588035,
+   "noise_rms": 0.06148333429005994,
+   "source": "trec/train/347",
+   "tokenization_note": "clitic 's split into a kept apostrophe and a player s"
+  },
+  {
+   "id": "trec-n12-029",
+   "task": "trec",
+   "full_text": [
+    "What film did Lee Marvin win the 1965 best actor Oscar for ?"
+   ],
+   "v_full": -17.9375,
+   "v_empty": -11.500008583068848,
+   "std_v": 2.7798583409758892,
+   "noise_rms": 0.06257447117750801,
+   "source": "trec/train/392",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-030",
+   "task": "trec",
+   "full_text": [
+    "What was the highest mountain on earth before Mount Everest was discovered ?"
+   ],
+   "v_full": -12.875,
+   "v_empty": -14.734389305114746,
+   "std_v": 3.427770353267684,
+   "noise_rms": 0.05945628778658222,
+   "source": "trec/train/412",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-031",
+   "task": "trec",
+   "full_text": [
+    "What song served as the closing theme of The Johnny Cash Show ?"
+   ],
+   "v_full": -18.781253814697266,
+   "v_empty": -11.500008583068848,
+   "std_v": 2.4662474354030253,
+   "noise_rms": 0.05267827432170421,
+   "source": "trec/train/445",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-032",
+   "task": "trec",
+   "full_text": [
+    "Where can I find a person 's address from a telephone number ?"
+   ],
+   "v_full": -6.875448226928711,
+   "v_empty": -10.937679290771484,
+   "std_v": 6.074039097421188,
+   "noise_rms": 0.05644318910992041,
+   "source": "trec/train/455",
+   "tokenization_note": "clitic 's split into a kept apostrophe and a player s"
+  },
+  {
+   "id": "trec-n12-033",
+   "task": "trec",
+   "full_text": [
+    "What English word comes from the Old French covrefeu , meaning cover fire ?"
+   ],
+   "v_full": -16.594850540161133,
+   "v_empty": -11.781258583068848,
+   "std_v": 2.1453554726818016,
+   "noise_rms": 0.048422374910886426,
+   "source": "trec/train/456",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-034",
+   "task": "trec",
+   "full_text": [
+    "What country did King Gustav V reign over from 197 to 195 ?"
+   ],
+   "v_full": -11.0,
+   "v_empty": -14.78126335144043,
+   "std_v": 4.365481025512676,
+   "noise_rms": 0.06279575616496114,
+   "source": "trec/train/462",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-035",
+   "task": "trec",
+   "full_text": [
+    "In what area of the world was the Six Day War fought ?"
+   ],
+   "v_full": 4.249938011169434,
+   "v_empty": -14.734389305114746,
+   "std_v": 5.804491131855203,
+   "noise_rms": 0.061526988743743065,
+   "source": "trec/train/465",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-036",
+   "task": "trec",
+   "full_text": [
+    "Whose first presidential order was : `` Let 's get this goddamn thing airborne '' ?"
+   ],
+   "v_full": -12.093767166137695,
+   "v_empty": -13.906322479248047,
+   "std_v": 5.037224351815666,
+   "noise_rms": 0.0767698057933269,
+   "source": "trec/train/525",
+   "tokenization_note": "clitic 's split into a kept apostrophe and a player s"
+  },
+  {
+   "id": "trec-n12-037",
+   "task": "trec",
+   "full_text": [
+    "In What city or state do the most gay men live in ?"
+   ],
+   "v_full": -5.968750953674316,
+   "v_empty": -14.734389305114746,
+   "std_v": 4.234961135220136,
+   "noise_rms": 0.06911612935020507,
+   "source": "trec/train/599",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-038",
+   "task": "trec",
+   "full_text": [
+    "How did shipyard inspector James J. Kilroy designate equipment as being satisfactory ?"
+   ],
+   "v_full": -17.12620735168457,
+   "v_empty": -17.593767166137695,
+   "std_v": 1.6449913469830872,
+   "noise_rms": 0.04650785910954618,
+   "source": "trec/train/621",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-039",
+   "task": "trec",
+   "full_text": [
+    "Where can I find the best free evidence for debate about Russia ?"
+   ],
+   "v_full": -12.000000953674316,
+   "v_empty": -14.734389305114746,
+   "std_v": 4.470601771320982,
+   "noise_rms": 0.05268878360891459,
+   "source": "trec/train/623",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-040",
+   "task": "trec",
+   "full_text": [
+    "What two colors are you blind to if you suffer from protanopia ?"
+   ],
+   "v_full": -23.390625,
+   "v_empty": -11.500008583068848,
+   "std_v": 2.725697484455626,
+   "noise_rms": 0.04843533385970752,
+   "source": "trec/train/631",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-041",
+   "task": "trec",
+   "full_text": [
+    "How long should a person wash their hands before they are clean ?"
+   ],
+   "v_full": 21.57352638244629,
+   "v_empty": 10.756187438964844,
+   "std_v": 4.930665740067363,
+   "noise_rms": 0.062088281765930495,
+   "source": "trec/train/673",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-042",
+   "task": "trec",
+   "full_text": [
+    "What are the top ten most common girl names in the US ?"
+   ],
+   "v_full": -26.9531192779541,
+   "v_empty": -13.906234741210938,
+   "std_v": 3.978908479318902,
+   "noise_rms": 0.0616619711189954,
+   "source": "trec/train/681",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-043",
+   "task": "trec",
+   "full_text": [
+    "What 19th-century writer had a country estate on the Hudson dubbed Sunnyside ?"
+   ],
+   "v_full": -14.687514305114746,
+   "v_empty": -14.031233787536621,
+   "std_v": 5.941444404169732,
+   "noise_rms": 0.08111662810257639,
+   "source": "trec/train/730",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-044",
+   "task": "trec",
+   "full_text": [
+    "Where does Buzz Aldrin want to build a permanent , manned space station ?"
+   ],
+   "v_full": -5.968751907348633,
+   "v_empty": -14.93751049041748,
+   "std_v": 3.9826227373673366,
+   "noise_rms": 0.046607205588587414,
+   "source": "trec/train/759",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-045",
+   "task": "trec",
+   "full_text": [
+    "Who was the first black golfer to tee off in the Masters ?"
+   ],
+   "v_full": -1.8437511920928955,
+   "v_empty": -13.906234741210938,
+   "std_v": 5.421031835203351,
+   "noise_rms": 0.0678662338290166,
+   "source": "trec/train/800",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-046",
+   "task": "trec",
+   "full_text": [
+    "What U.S. President showed a fondness for munching on bee pollen bars ?"
+   ],
+   "v_full": -15.49999713897705,
+   "v_empty": -14.031233787536621,
+   "std_v": 3.811353479170697,
+   "noise_rms": 0.06699437150214624,
+   "source": "trec/train/802",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-047",
+   "task": "trec",
+   "full_text": [
+    "Whose cover is that of an employee of Universal Import and Export ?"
+   ],
+   "v_full": -10.531390190124512,
+   "v_empty": -13.906234741210938,
+   "std_v": 5.716216245116328,
+   "noise_rms": 0.06190373224622934,
+   "source": "trec/train/804",
+   "tokenization_note": null
+  },
+  {
+   "id": "trec-n12-048",
+   "task": "trec",
+   "full_text": [
+    "What is the meaning of W.B. Yeat 's poem , `` The Three Hermits ? ''"
+   ],
+   "v_full": -11.156610488891602,
+   "v_empty": -18.06256103515625,
+   "std_v": 1.9717790036553882,
+   "noise_rms": 0.04582382085215038,
+   "source": "trec/train/809",
+   "tokenization_note": "clitic 's split into a kept apostrophe and a player s"
+  },
+  {
+   "id": "trec-n12-049",
+   "task": "trec",
+   "full_text": [
+    "What is the student population at the University of Massachusetts in Amherst ?"
+   ],
+   "v_full": 17.122209548950195,
+   "v_empty": 10.756187438964844,
+   "std_v": 5.164916998291807,
+   "noise_rms": 0.06623042750923144,
+   "source": "trec/train/862",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-000",
+   "task": "snli",
+   "full_text": [
+    "An older women tending to a garden.",
+    "The lady is cooking dinner"
+   ],
+   "v_full": 22.22278594970703,
+   "v_empty": -4.402328014373779,
+   "std_v": 10.950683554672926,
+   "noise_rms": 0.08025046682941402,
+   "source": "snli/test/69",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-001",
+   "task": "snli",
+   "full_text": [
+    "A woman working long hours.",
+    "A woman is working in a factory."
+   ],
+   "v_full": -0.22162586450576782,
+   "v_empty": 0.9788876175880432,
+   "std_v": 7.102755561337825,
+   "noise_rms": 0.06981691788647183,
+   "source": "snli/test/117",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-002",
+   "task": "snli",
+   "full_text": [
+    "Two teenage girls conversing next to lockers.",
+    "People talking next to lockers."
+   ],
+   "v_full": 12.867074012756348,
+   "v_empty": -3.469982862472534,
+   "std_v": 6.604796304283909,
+   "noise_rms": 0.0644771873579294,
+   "source": "snli/test/121",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-003",
+   "task": "snli",
+   "full_text": [
+    "The girls walk down the street.",
+    "Girls set down in the street."
+   ],
+   "v_full": 15.88669490814209,
+   "v_empty": -1.1405726671218872,
+   "std_v": 9.651980798195211,
+   "noise_rms": 0.08078705070658165,
+   "source": "snli/test/169",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-004",
+   "task": "snli",
+   "full_text": [
+    "Six dogs swimming in a river.",
+    "Six dogs swim across the river."
+   ],
+   "v_full": 0.3102681040763855,
+   "v_empty": 0.9788876175880432,
+   "std_v": 7.547624006725262,
+   "noise_rms": 0.08430519148058684,
+   "source": "snli/test/186",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-005",
+   "task": "snli",
+   "full_text": [
+    "A newlywed couple laughing and talking amongst themselves.",
+    "The couple is divorced."
+   ],
+   "v_full": 29.487899780273438,
+   "v_empty": -1.1405726671218872,
+   "std_v": 14.826357486541056,
+   "noise_rms": 0.07729664413715802,
+   "source": "snli/test/230",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-006",
+   "task": "snli",
+   "full_text": [
+    "A goofy looking woman is singing on stage.",
+    "A woman is singing."
+   ],
+   "v_full": 20.45508575439453,
+   "v_empty": -3.4457006454467773,
+   "std_v": 7.664161166754479,
+   "noise_rms": 0.06120448953088017,
+   "source": "snli/test/240",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-007",
+   "task": "snli",
+   "full_text": [
+    "A man playing billiards at a bar.",
+    "A man is playing billiards."
+   ],
+   "v_full": 23.871471405029297,
+   "v_empty": -3.469982862472534,
+   "std_v": 7.156894000004413,
+   "noise_rms": 0.05889657947042535,
+   "source": "snli/test/346",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-008",
+   "task": "snli",
+   "full_text": [
+    "Several women are playing volleyball.",
+    "A bunch of women are playing volleyball"
+   ],
+   "v_full": 11.075068473815918,
+   "v_empty": -2.5494978427886963,
+   "std_v": 6.244536413993803,
+   "noise_rms": 0.06367638389029631,
+   "source": "snli/test/386",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-009",
+   "task": "snli",
+   "full_text": [
+    "Some dogs are running on a deserted beach.",
+    "They are in Hawaii."
+   ],
+   "v_full": -0.4627046287059784,
+   "v_empty": 0.9788876175880432,
+   "std_v": 5.1181531958274755,
+   "noise_rms": 0.06371281763818806,
+   "source": "snli/test/471",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-010",
+   "task": "snli",
+   "full_text": [
+    "many children play in the water.",
+    "The children are playing mini golf."
+   ],
+   "v_full": 14.297197341918945,
+   "v_empty": -1.1405726671218872,
+   "std_v": 10.741683399393182,
+   "noise_rms": 0.08083094627059963,
+   "source": "snli/test/500",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-011",
+   "task": "snli",
+   "full_text": [
+    "Girl in red jumping up",
+    "The girl is sitting on the grass."
+   ],
+   "v_full": 17.86345863342285,
+   "v_empty": 0.7790759205818176,
+   "std_v": 10.365196724612426,
+   "noise_rms": 0.07189606236009617,
+   "source": "snli/test/526",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-012",
+   "task": "snli",
+   "full_text": [
+    "3 ladies with numbers on their shirts running.",
+    "There are ladies running."
+   ],
+   "v_full": 23.785402297973633,
+   "v_empty": -3.4457006454467773,
+   "std_v": 9.453904895120697,
+   "noise_rms": 0.06655670423431612,
+   "source": "snli/test/528",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-013",
+   "task": "snli",
+   "full_text": [
+    "Four children are playing in some water.",
+    "The children are doing chores."
+   ],
+   "v_full": 26.264841079711914,
+   "v_empty": -1.1405726671218872,
+   "std_v": 11.498487060491083,
+   "noise_rms": 0.07033221467524459,
+   "source": "snli/test/551",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-014",
+   "task": "snli",
+   "full_text": [
+    "Villagers pulling in the fish boat.",
+    "There are people pulling a boat."
+   ],
+   "v_full": 14.554862976074219,
+   "v_empty": -3.4457006454467773,
+   "std_v": 8.19886047164096,
+   "noise_rms": 0.060104501483227185,
+   "source": "snli/test/677",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-015",
+   "task": "snli",
+   "full_text": [
+    "Five children playing soccer chase after a ball.",
+    "They are playing football."
+   ],
+   "v_full": -15.603780746459961,
+   "v_empty": -1.1405726671218872,
+   "std_v": 9.221829481448026,
+   "noise_rms": 0.0757288993096279,
+   "source": "snli/test/684",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-016",
+   "task": "snli",
+   "full_text": [
+    "A family walking with a soldier.",
+    "The barber cuts a man's hair."
+   ],
+   "v_full": 26.24382972717285,
+   "v_empty": -1.1405726671218872,
+   "std_v": 7.859298458261818,
+   "noise_rms": 0.07225100669892132,
+   "source": "snli/test/715",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-017",
+   "task": "snli",
+   "full_text": [
+    "Boy in midair on bicycle",
+    "A boy is airborne on a bicycle."
+   ],
+   "v_full": 21.922496795654297,
+   "v_empty": -4.541131973266602,
+   "std_v": 8.33006493789118,
+   "noise_rms": 0.06525058037676902,
+   "source": "snli/test/725",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-018",
+   "task": "snli",
+   "full_text": [
+    "two boys reading superhero books",
+    "Two boys reading a book about spiderman."
+   ],
+   "v_full": 7.71431827545166,
+   "v_empty": -0.8284627795219421,
+   "std_v": 8.452734062127199,
+   "noise_rms": 0.07956020522788446,
+   "source": "snli/test/771",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-019",
+   "task": "snli",
+   "full_text": [
+    "Blond woman overlooking Seattle Space Needle scene.",
+    "A tourist checking out Seattle."
+   ],
+   "v_full": 6.761427402496338,
+   "v_empty": 0.9788876175880432,
+   "std_v": 8.512157910630366,
+   "noise_rms": 0.06610262423923513,
+   "source": "snli/test/786",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-020",
+   "task": "snli",
+   "full_text": [
+    "A man cooking over high flames.",
+    "A man is raking the yard."
+   ],
+   "v_full": 28.131633758544922,
+   "v_empty": -1.1405726671218872,
+   "std_v": 9.808659754395654,
+   "noise_rms": 0.08367476760004254,
+   "source": "snli/test/822",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-021",
+   "task": "snli",
+   "full_text": [
+    "Four women competitively rollerskating around an area.",
+    "Women rollerskating around an are"
+   ],
+   "v_full": 6.678815841674805,
+   "v_empty": -2.6433897018432617,
+   "std_v": 7.395683351252872,
+   "noise_rms": 0.06428664974428852,
+   "source": "snli/test/856",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-022",
+   "task": "snli",
+   "full_text": [
+    "Several women wearing dresses dance in the forest.",
+    "There are men dancing"
+   ],
+   "v_full": 24.73627471923828,
+   "v_empty": -4.402328014373779,
+   "std_v": 14.049587359163734,
+   "noise_rms": 0.08175812801347311,
+   "source": "snli/test/870",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-023",
+   "task": "snli",
+   "full_text": [
+    "A brown dog jumps over an obstacle.",
+    "The dog is a chihuahua."
+   ],
+   "v_full": -14.842155456542969,
+   "v_empty": 0.9788876175880432,
+   "std_v": 7.276919802850058,
+   "noise_rms": 0.10113752471840896,
+   "source": "snli/test/891",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-024",
+   "task": "snli",
+   "full_text": [
+    "Two ladies at workout in mother nature.",
+    "The two ladies are outside."
+   ],
+   "v_full": 11.970463752746582,
+   "v_empty": -3.4457006454467773,
+   "std_v": 5.298046478262731,
+   "noise_rms": 0.0599817331370779,
+   "source": "snli/test/911",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-025",
+   "task": "snli",
+   "full_text": [
+    "A kid playing a game called The Derby.",
+    "The child is sleeping."
+   ],
+   "v_full": 29.025644302368164,
+   "v_empty": -1.1405726671218872,
+   "std_v": 12.907407453067691,
+   "noise_rms": 0.06935087813518356,
+   "source": "snli/test/912",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-026",
+   "task": "snli",
+   "full_text": [
+    "A boy in the woods.",
+    "There is a boy in the woods."
+   ],
+   "v_full": 22.28563117980957,
+   "v_empty": -3.4457006454467773,
+   "std_v": 8.761242159398048,
+   "noise_rms": 0.06575604694384023,
+   "source": "snli/test/1077",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-027",
+   "task": "snli",
+   "full_text": [
+    "Workers wearing orange vests stand near rail tracks.",
+    "Workers are standing outside."
+   ],
+   "v_full": -2.653773784637451,
+   "v_empty": -3.4457006454467773,
+   "std_v": 4.613686376547261,
+   "noise_rms": 0.05375711876837058,
+   "source": "snli/test/1097",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-028",
+   "task": "snli",
+   "full_text": [
+    "Children bathe in water from large drums.",
+    "The kids are not reading."
+   ],
+   "v_full": -3.8764941692352295,
+   "v_empty": -3.4457006454467773,
+   "std_v": 8.691849218040721,
+   "noise_rms": 0.058333788138605985,
+   "source": "snli/test/1099",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-029",
+   "task": "snli",
+   "full_text": [
+    "Two guys walking, one carrying a skateboard",
+    "The men are carrying bicycles."
+   ],
+   "v_full": 26.17240333557129,
+   "v_empty": 1.1082229614257812,
+   "std_v": 12.290983781474436,
+   "noise_rms": 0.0767620377414239,
+   "source": "snli/test/1128",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-030",
+   "task": "snli",
+   "full_text": [
+    "A black dog is digging in the snow.",
+    "A dog outside digging."
+   ],
+   "v_full": 5.580373287200928,
+   "v_empty": -3.4457006454467773,
+   "std_v": 5.970558161327224,
+   "noise_rms": 0.060505016765502774,
+   "source": "snli/test/1165",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-031",
+   "task": "snli",
+   "full_text": [
+    "A girl jumps in the air.",
+    "A girl jumping rope on Mars."
+   ],
+   "v_full": 24.638816833496094,
+   "v_empty": -1.1405726671218872,
+   "std_v": 9.363249088680933,
+   "noise_rms": 0.07544737189323925,
+   "source": "snli/test/1167",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-032",
+   "task": "snli",
+   "full_text": [
+    "A man is walking in the street.",
+    "A man is walking outside."
+   ],
+   "v_full": 0.0009298324584960938,
+   "v_empty": -3.4457006454467773,
+   "std_v": 6.353728866318315,
+   "noise_rms": 0.059667595478965586,
+   "source": "snli/test/1191",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-033",
+   "task": "snli",
+   "full_text": [
+    "a young man wearing dark sunglasses smiling",
+    "A guy is wearing sunglasses."
+   ],
+   "v_full": 18.281457901000977,
+   "v_empty": -4.541131973266602,
+   "std_v": 6.428337631556523,
+   "noise_rms": 0.053388157992207565,
+   "source": "snli/test/1254",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-034",
+   "task": "snli",
+   "full_text": [
+    "a red-haired woman playing the violin",
+    "A woman is playing an instrument."
+   ],
+   "v_full": 21.099550247192383,
+   "v_empty": -4.541131973266602,
+   "std_v": 8.77618027053955,
+   "noise_rms": 0.0643855479512941,
+   "source": "snli/test/1348",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-035",
+   "task": "snli",
+   "full_text": [
+    "A man is renovating a room.",
+    "A man is in a room."
+   ],
+   "v_full": 5.577200412750244,
+   "v_empty": -3.4457006454467773,
+   "std_v": 6.770338310624246,
+   "noise_rms": 0.059926937357983705,
+   "source": "snli/test/1398",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-036",
+   "task": "snli",
+   "full_text": [
+    "3 girls chatting and laughing on the stairwell.",
+    "Girls are at school."
+   ],
+   "v_full": 7.682344913482666,
+   "v_empty": 0.8954678773880005,
+   "std_v": 6.609766762687329,
+   "noise_rms": 0.07375358302928126,
+   "source": "snli/test/1430",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-037",
+   "task": "snli",
+   "full_text": [
+    "Shipyard workers are standing around.",
+    "Shipyard workers are waiting on the docks"
+   ],
+   "v_full": 4.887841701507568,
+   "v_empty": 2.456580400466919,
+   "std_v": 5.480100895352681,
+   "noise_rms": 0.0634473475602507,
+   "source": "snli/test/1431",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-038",
+   "task": "snli",
+   "full_text": [
+    "Three women sit together near woven walls.",
+    "The woven walls are multicolored."
+   ],
+   "v_full": 1.4384393692016602,
+   "v_empty": 0.9788876175880432,
+   "std_v": 8.300549438885223,
+   "noise_rms": 0.08433407418705265,
+   "source": "snli/test/1719",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-039",
+   "task": "snli",
+   "full_text": [
+    "A worker is doing a job on scaffolding.",
+    "A tall human working"
+   ],
+   "v_full": -7.260288715362549,
+   "v_empty": 2.3819329738616943,
+   "std_v": 5.728262940529957,
+   "noise_rms": 0.06925762153019466,
+   "source": "snli/test/1735",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-040",
+   "task": "snli",
+   "full_text": [
+    "kid practicing karate move",
+    "A kid is practicing a complicated karate move."
+   ],
+   "v_full": 3.8236889839172363,
+   "v_empty": -0.8592533469200134,
+   "std_v": 5.926973030590381,
+   "noise_rms": 0.06685193463762562,
+   "source": "snli/test/1785",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-041",
+   "task": "snli",
+   "full_text": [
+    "Two soccer players are going after the ball.",
+    "People are playing baseball."
+   ],
+   "v_full": 26.419979095458984,
+   "v_empty": -1.1405726671218872,
+   "std_v": 14.057797662537483,
+   "noise_rms": 0.06935748985079306,
+   "source": "snli/test/1922",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-042",
+   "task": "snli",
+   "full_text": [
+    "The guitarist performs a rocking solo.",
+    "the musician is at home sleeping"
+   ],
+   "v_full": 28.618202209472656,
+   "v_empty": -4.402328014373779,
+   "std_v": 12.82627520877603,
+   "noise_rms": 0.07391944947800297,
+   "source": "snli/test/1926",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-043",
+   "task": "snli",
+   "full_text": [
+    "Three women are dressed in ninja costumes.",
+    "The ninja costumes are black."
+   ],
+   "v_full": 4.675356388092041,
+   "v_empty": 0.9788876175880432,
+   "std_v": 5.248131421740233,
+   "noise_rms": 0.06960178648473453,
+   "source": "snli/test/2111",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-044",
+   "task": "snli",
+   "full_text": [
+    "A couple walking down the street.",
+    "An old couple walking, holding hands"
+   ],
+   "v_full": 5.657171249389648,
+   "v_empty": -5.685176849365234,
+   "std_v": 7.095759987847785,
+   "noise_rms": 0.07801017323806803,
+   "source": "snli/test/2160",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-045",
+   "task": "snli",
+   "full_text": [
+    "A man standing alone in a park.",
+    "a man alone at home"
+   ],
+   "v_full": 19.697978973388672,
+   "v_empty": -4.402328014373779,
+   "std_v": 10.403293399436677,
+   "noise_rms": 0.07534338382218289,
+   "source": "snli/test/2208",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-046",
+   "task": "snli",
+   "full_text": [
+    "This off-roading driver has tipped his truck.",
+    "An off-roading truck was totalled."
+   ],
+   "v_full": 2.8955352306365967,
+   "v_empty": 0.8954678773880005,
+   "std_v": 5.998305721804783,
+   "noise_rms": 0.084238786580592,
+   "source": "snli/test/2284",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-047",
+   "task": "snli",
+   "full_text": [
+    "Motorcycle rider going over a bump.",
+    "Camel rider going over a bump."
+   ],
+   "v_full": 26.287548065185547,
+   "v_empty": -1.1405726671218872,
+   "std_v": 10.209730013010129,
+   "noise_rms": 0.0692807690170249,
+   "source": "snli/test/2301",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-048",
+   "task": "snli",
+   "full_text": [
+    "A little boy playing with two rubber chickens.",
+    "The boy is outdoors."
+   ],
+   "v_full": 7.721899509429932,
+   "v_empty": 0.9788876175880432,
+   "std_v": 5.974144882450643,
+   "noise_rms": 0.06420649453195498,
+   "source": "snli/test/2437",
+   "tokenization_note": null
+  },
+  {
+   "id": "snli-n12-049",
+   "task": "snli",
+   "full_text": [
+    "The children play in the pool.",
+    "The children are playing Marco Polo."
+   ],
+   "v_full": -11.932440757751465,
+   "v_empty": 0.9788876175880432,
+   "std_v": 7.845202762377348,
+   "noise_rms": 0.09673981268639821,
+   "source": "snli/test/2464",
+   "tokenization_note": null
+  }
+ ],
+ "seconds": 357.2223279476166,
+ "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+ "tokenizer_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+ "transformers": "5.20.1"
+}

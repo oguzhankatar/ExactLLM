@@ -1,0 +1,16 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+ "tokenizer_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+ "key": "qwen3_1p7b",
+ "n": 16,
+ "ref_dtype": "float32",
+ "mass_median": 0.9999982118606567,
+ "mass_below_0.5": 0.023291015625,
+ "ref_dev_rms_median": 0.038605952069261505,
+ "batch_dev_rms_median": 0.047266362933648984,
+ "sign_flips_vs_ref": 0.000927734375,
+ "torch": "2.11.0+cu128",
+ "seconds": 162.68425917625427,
+ "transformers": "5.20.1"
+}

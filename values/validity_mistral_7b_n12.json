@@ -1,0 +1,16 @@
+{
+ "model": "mistralai/Mistral-7B-Instruct-v0.3",
+ "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+ "tokenizer_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+ "key": "mistral_7b",
+ "n": 12,
+ "ref_dtype": "bfloat16",
+ "mass_median": 0.9954793155193329,
+ "mass_below_0.5": 0.08626953125,
+ "ref_dev_rms_median": 0.15858355347864522,
+ "batch_dev_rms_median": 0.02722684057379646,
+ "sign_flips_vs_ref": 0.0032421875,
+ "torch": "2.11.0+cu128",
+ "seconds": 599.2614347934723,
+ "transformers": "5.20.1"
+}

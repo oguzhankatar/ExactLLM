@@ -1,0 +1,30 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]" "shapiq[sparse]==1.9.0"
+      - name: Run tests
+        run: pytest -q
+      - name: Run the example
+        run: python examples/quickstart.py
+      - name: Check the exact indices against shapiq
+        run: python bench/exact_fast.py
+      - name: Audit the estimator runs
+        run: python bench/audit_runs.py

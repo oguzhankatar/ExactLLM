@@ -1,0 +1,16 @@
+{
+ "model": "microsoft/Phi-4-mini-instruct",
+ "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+ "tokenizer_revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+ "key": "phi4_mini",
+ "n": 12,
+ "ref_dtype": "float32",
+ "mass_median": 0.9959854185581207,
+ "mass_below_0.5": 0.00197265625,
+ "ref_dev_rms_median": 0.016620913967274716,
+ "batch_dev_rms_median": 0.02097988835561935,
+ "sign_flips_vs_ref": 0.00109375,
+ "torch": "2.11.0+cu128",
+ "seconds": 638.3844065666199,
+ "transformers": "5.20.1"
+}

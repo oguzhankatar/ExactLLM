@@ -1,0 +1,5 @@
+{
+ "generator": "shapiq_games.synthetic.SOUM",
+ "n_basis_games": 50,
+ "random_state": "instance number"
+}

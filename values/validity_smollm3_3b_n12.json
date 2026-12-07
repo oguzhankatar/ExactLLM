@@ -1,0 +1,16 @@
+{
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "tokenizer_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "key": "smollm3_3b",
+ "n": 12,
+ "ref_dtype": "float32",
+ "mass_median": 0.9774424731731415,
+ "mass_below_0.5": 0.07869140625,
+ "ref_dev_rms_median": 0.011742482425726414,
+ "batch_dev_rms_median": 0.017618861827761446,
+ "sign_flips_vs_ref": 0.00037109375,
+ "torch": "2.11.0+cu128",
+ "seconds": 1285.6761457920074,
+ "transformers": "5.20.1"
+}

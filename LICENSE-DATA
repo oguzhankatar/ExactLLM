@@ -1,0 +1,18 @@
+ExactLLM data license
+
+Copyright (c) 2026 Oguzhan Katar
+
+The value tables (values/), the exact indices and estimator results (results/) and the instance files (data/) of
+this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party content. The input sentences quoted in data/instances_n*.json and values/*.json are distributed under
+the terms of their sources and are not covered by the license above:
+  SNLI (stanfordnlp/snli)          CC BY-SA 4.0
+  SST-2 (stanfordnlp/sst2)         no license stated by the source
+  CoLA (nyu-mll/glue, cola)        no license stated by the source
+  TREC (SetFit/TREC-QC)            no license stated by the source
+Every instance records the dataset split and index of its input. The values were computed with models released
+under Apache 2.0 (Qwen3, OLMo-2, Mistral-7B-Instruct-v0.3, Granite-3.3, SmolLM3, DistilBERT) and MIT (Phi-4-mini).
+The code of this repository is licensed under the MIT License (LICENSE).

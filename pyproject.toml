@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exactllm"
+version = "1.0.0"
+description = "Exhaustively evaluated language-model games for benchmarking Shapley value and interaction estimators"
+readme = "README.md"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSE-DATA"]
+authors = [{ name = "Oguzhan Katar", email = "okatar@firat.edu.tr" }]
+requires-python = ">=3.12"
+keywords = ["Shapley values", "Shapley interactions", "explainable AI", "large language models", "benchmark",
+            "cooperative games", "shapiq"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["numpy>=1.26", "pandas>=2.0", "scipy>=1.11", "shapiq>=1.9", "xgboost", "lightgbm"]
+
+[project.optional-dependencies]
+bench = ["shapiq[sparse]==1.9.0", "scikit-learn", "joblib"]
+measure = ["torch>=2.6", "transformers>=5.0", "huggingface_hub", "accelerate", "safetensors", "pyarrow"]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/oguzhankatar/ExactLLM"
+
+[tool.setuptools]
+packages = ["exactllm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

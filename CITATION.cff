@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use ExactLLM, please cite it as below."
+title: "ExactLLM: exhaustively evaluated language-model games for benchmarking Shapley value and interaction estimators"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-07
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/oguzhankatar/ExactLLM"
+keywords:
+  - Shapley values
+  - Shapley interactions
+  - explainable artificial intelligence
+  - large language models
+  - benchmark
+  - cooperative games
+authors:
+  - family-names: Katar
+    given-names: Oguzhan
+    orcid: "https://orcid.org/0000-0002-5628-3543"
+    affiliation: "Department of Software Engineering, Faculty of Technology, Firat University, Elazig, Türkiye"
+    email: okatar@firat.edu.tr

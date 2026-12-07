@@ -1,0 +1,2 @@
+# SOUM reference games (Python 3.11): shapiq_games.synthetic.SOUM of shapiq 1.4.1.
+shapiq==1.4.1

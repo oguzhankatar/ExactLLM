@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# written while the pipeline runs
+values/*.partial.npz
+values/*.tmp.npz
+values/*_test.npz
+values/*_test.json
+values/run_log.txt
+values/validity_log.txt
+results/parts/
+results/bench_log.txt
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+ "model": "ibm-granite/granite-3.3-2b-instruct",
+ "revision": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+ "tokenizer_revision": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+ "key": "granite33_2b",
+ "n": 12,
+ "ref_dtype": "float32",
+ "mass_median": 0.9956555068492889,
+ "mass_below_0.5": 0.163359375,
+ "ref_dev_rms_median": 0.02050244332416271,
+ "batch_dev_rms_median": 0.02667231326530644,
+ "sign_flips_vs_ref": 0.00048828125,
+ "torch": "2.11.0+cu128",
+ "seconds": 1101.0624408721924,
+ "transformers": "5.20.1"
+}

@@ -1,0 +1,13 @@
+{
+ "model": "lvwerra/distilbert-imdb",
+ "value": "logit(positive) - logit(negative)",
+ "id2label": {
+  "0": "NEGATIVE",
+  "1": "POSITIVE"
+ },
+ "device": "cpu",
+ "dtype": "float32",
+ "revision": "0fc02cd68445b599a9cb2da2368050e7fb31d29a",
+ "transformers": "5.20.1",
+ "weights_note": "the weights of revision 0fc02cd were read from its automatic safetensors conversion (refs/pr/5, 5ee4bcd), whose 104 tensors equal those of pytorch_model.bin"
+}

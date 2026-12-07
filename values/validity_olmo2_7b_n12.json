@@ -1,0 +1,16 @@
+{
+ "model": "allenai/OLMo-2-1124-7B-Instruct",
+ "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+ "tokenizer_revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+ "key": "olmo2_7b",
+ "n": 12,
+ "ref_dtype": "bfloat16",
+ "mass_median": 0.9994239509105682,
+ "mass_below_0.5": 0.006953125,
+ "ref_dev_rms_median": 0.06269092747328574,
+ "batch_dev_rms_median": 0.010612395334825378,
+ "sign_flips_vs_ref": 0.00240234375,
+ "torch": "2.11.0+cu128",
+ "seconds": 608.3610181808472,
+ "transformers": "5.20.1"
+}
