@@ -76,9 +76,9 @@ if __name__ == "__main__":
     print(t, s)
     P = [i for i, x in enumerate(t) if is_word(x)]
     print(P)
-    import itertools
     for drop in ([], [P[0]], [P[2]], [P[-1]], [P[5]]):
         keep = [i not in drop for i in range(len(t))]
         print(repr(render(t, s, keep)))
     t2, s2 = tokenize_sst("it 's a charming and often affecting journey . ")
-    print(repr(render(t2, s2, [True] * len(t2), sst=True)), repr(render(t2, s2, [False] + [True] * (len(t2) - 1), sst=True)))
+    print(repr(render(t2, s2, [True] * len(t2), sst=True)),
+          repr(render(t2, s2, [False] + [True] * (len(t2) - 1), sst=True)))

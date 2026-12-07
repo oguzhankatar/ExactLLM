@@ -46,7 +46,8 @@ def main():
                 lab = d[d.label >= 0]
                 acc = float(((lab.v_full > 0) == (lab.label == POSITIVE_LABEL[task])).mean()) if len(lab) else np.nan
                 pos = lab.label == POSITIVE_LABEL[task]
-                bal = float(np.mean([(lab.v_full[pos] > 0).mean(), (lab.v_full[~pos] <= 0).mean()]))                     if pos.any() and (~pos).any() else np.nan
+                bal = (float(np.mean([(lab.v_full[pos] > 0).mean(), (lab.v_full[~pos] <= 0).mean()]))
+                       if pos.any() and (~pos).any() else np.nan)
                 n_acc = len(lab)
             else:
                 acc, n_acc, bal = float((d.v_full > 0).mean()), len(d), np.nan

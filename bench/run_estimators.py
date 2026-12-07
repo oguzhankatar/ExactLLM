@@ -19,7 +19,6 @@ writes ../results/est_<key>_<group>.csv.gz and (group rest) ../results/exact_<ke
 """
 import argparse
 import pickle
-import subprocess
 import os
 import time
 import warnings
@@ -131,7 +130,8 @@ def main():
     tasks = [str(i).split("-")[0] for i in ids]
     n = int(round(np.log2(V.shape[1])))
     jobs = a.jobs
-    if a.group != "rest" and n > 12:      # LightGBM at n = 16 needs more memory per worker: fewer workers if commit is short
+    if a.group != "rest" and n > 12:
+        # LightGBM at n = 16 needs more memory per worker: fewer workers if commit is short
         free = commit_free_gb()
         jobs = min(a.jobs, 16 if free > 30 else 8 if free > 20 else 4)
     # one file per game, so that a crashed worker costs one game and a rerun resumes

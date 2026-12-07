@@ -55,8 +55,7 @@ def exact_fast(v, k=2):
 
 
 def selftest(ns=(4, 7, 10, 12), reps=3):
-    import shapiq
-    from estimators import TableGame, exact_values
+    from estimators import exact_values
     rng = np.random.default_rng(0)
     worst = 0.0
     for n in ns:

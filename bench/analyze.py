@@ -25,7 +25,6 @@ Conventions
 usage: python analyze.py   -> ../results/tables/*.csv
 """
 import glob
-import json
 import os
 
 import numpy as np
