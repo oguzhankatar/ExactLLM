@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use ExactLLM, please cite it as below."
+message: "If you use ExactLLM, please cite the paper below."
 title: "ExactLLM: exhaustively evaluated language-model games for benchmarking Shapley value and interaction estimators"
 type: dataset
 version: 1.0.0
@@ -21,3 +21,20 @@ authors:
     orcid: "https://orcid.org/0000-0002-5628-3543"
     affiliation: "Department of Software Engineering, Faculty of Technology, Firat University, Elazig, Türkiye"
     email: okatar@firat.edu.tr
+
+preferred-citation:
+  type: article
+  title: "ExactLLM: Exhaustively Evaluated Language-Model Games for Benchmarking Shapley Value and Interaction Estimators"
+  authors:
+    - family-names: Katar
+      given-names: Oguzhan
+      orcid: "https://orcid.org/0000-0002-5628-3543"
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.11095"
+      description: "arXiv identifier (cs.LG)"
+    - type: doi
+      value: "10.48550/arXiv.2612.11095"
+  url: "https://arxiv.org/abs/2612.11095"

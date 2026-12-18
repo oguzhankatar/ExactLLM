@@ -267,16 +267,19 @@ of the SV estimators with N = 12.
 
 ## Citation
 
-If you use ExactLLM, please cite:
+If you use ExactLLM, please cite the paper ([arXiv:2612.11095](https://arxiv.org/abs/2612.11095)):
 
 ```bibtex
 @misc{katar2026exactllm,
-  title        = {{ExactLLM}: Exhaustively Evaluated Language-Model Games for Benchmarking {Shapley} Value and
-                  Interaction Estimators},
-  author       = {Katar, Oguzhan},
-  year         = {2026},
-  howpublished = {\url{https://github.com/oguzhankatar/ExactLLM}},
-  note         = {Version 1.0}
+  title         = {{ExactLLM}: Exhaustively Evaluated Language-Model Games for Benchmarking {Shapley} Value and
+                   Interaction Estimators},
+  author        = {Katar, Oguzhan},
+  year          = {2026},
+  eprint        = {2612.11095},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2612.11095},
+  url           = {https://arxiv.org/abs/2612.11095}
 }
 ```
 
